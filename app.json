@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Stackpost",
+    "slug": "stackpost",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "stackpost",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "com.olateju.stackpost",
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.olateju.stackpost",
+      "allowBackup": false,
+      "adaptiveIcon": { "foregroundImage": "./assets/images/icon.png", "backgroundColor": "#0F766E" },
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": { "output": "single", "favicon": "./assets/images/favicon.png" },
+    "plugins": ["expo-router", "expo-secure-store", ["expo-splash-screen", { "backgroundColor": "#0F766E", "image": "./assets/images/icon.png", "imageWidth": 120 }]],
+    "experiments": { "typedRoutes": false, "reactCompiler": true }
+  }
+}
