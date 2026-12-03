@@ -2,6 +2,10 @@
 
 Write once, post everywhere. A personal publishing app: draft posts in Markdown on your phone, publish them to your own blog, and cross-post to **dev.to**, **Hashnode** and **Medium**, with every copy pointing back to your blog as the original.
 
+<p>
+  <img src="docs/screenshots/02-posts.png" width="230" alt="Posts with publish status" />
+</p>
+
 ## How it works
 
 ```
@@ -39,3 +43,7 @@ npm run typecheck
 ```
 
 The publisher functions take `fetch` as a parameter, so the tests assert the exact URL, headers and body sent to each platform without touching the network.
+
+## License
+
+MIT
